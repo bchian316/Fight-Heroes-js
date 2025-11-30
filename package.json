@@ -1,0 +1,27 @@
+{
+  "name": "fight-heroes",
+  "version": "1.0.0",
+  "description": "A simple turn-based fighting game where heroes battle each other until one emerges victorious. ok wtf is this",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bchian316/Fight-Heroes-js.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/bchian316/Fight-Heroes-js/issues"
+  },
+  "homepage": "https://github.com/bchian316/Fight-Heroes-js#readme",
+  "dependencies": {
+    "phaser": "^3.90.0"
+  }
+}
